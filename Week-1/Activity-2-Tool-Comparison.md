@@ -4,19 +4,23 @@
 
 ChatGPT, Gemini and Claude are Generative AI tools. They can understand user prompts and generate text, answer questions and assist with different tasks.
 
-## Comparison Table
+Comparison of Three Free AI Tools
 
-| Feature      | ChatGPT | Gemini | Claude |
+| Comparison | ChatGPT | Gemini | Claude |
 |---|---|---|---|
-| Developed by | OpenAI | Google | Anthropic |
-| Main purpose | General AI assistance | General AI assistance | General AI assistance |
-| Text generation | Yes | Yes | Yes |
-| Coding assistance | Yes | Yes | Yes |
-| Image understanding | Yes | Yes | Yes |
-| Image generation | Available | Available | Not a primary feature |
-| Writing assistance | Yes | Yes | Yes |
-| Document analysis | Available | Available | Available |
-| Special features | Data analysis, voice and tools | Google ecosystem integration | Artifacts and Projects |
+| **Developed by** | OpenAI | Google | Anthropic |
+| **Good at** | Learning, writing, coding, data analysis | Google ecosystem, multimodal tasks, learning and research | Long-form writing, coding, document analysis |
+| **Limitations** | Usage limits for advanced tools, uploads and image generation | Prompt and feature usage limits; availability can vary | Usage limits reset periodically; some advanced features require a paid plan |
+| **Free plan** | Free chat, web search, file/image uploads and limited tool usage | Free access with standard usage limits | Free chat, web search, Artifacts and limited usage |
+| **Best suited for** | General-purpose AI assistance | Google-connected workflows and multimodal assistance | Writing, coding and document-focused tasks |
+
+*Note: Free-plan features and usage limits may change over time and can vary by account and region.*
+
+## Official References
+
+1. [ChatGPT Free Tier](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)
+2. [Gemini Usage Limits](https://support.google.com/gemini/answer/16275805?hl=en)
+3. [Claude Pricing and Free Plan](https://claude.com/pricing)
 
 ## Conclusion
 
